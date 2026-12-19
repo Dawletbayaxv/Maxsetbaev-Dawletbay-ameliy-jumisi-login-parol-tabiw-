@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="11_misal"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 03:26:56 "/>
+        <attribute name="created" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTEtMjY7IjAzOjIzOjU4ICI7MjQyMw=="/>
+        <attribute name="edited" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTEtMjY7IjAzOjM3OjAyICI7MTsyNTI1"/>
+        <attribute name="edited" value="OEp1cDE7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwMzoyNjo1NiAiOzE7MjQ5Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="q, w, a, b" type="String" array="False" size=""/>
+            <declare name="e" type="Integer" array="False" size=""/>
+            <assign variable="a" expression="dawletbay"/>
+            <assign variable="b" expression="2012"/>
+            <while expression="w!=a and q!=b">
+                <output expression="&quot;Loginin'izdi kiritin'&quot;" newline="True"/>
+                <input variable="q"/>
+                <output expression="&quot;Parolin'izdi kiritin'&quot;" newline="True"/>
+                <input variable="w"/>
+                <if expression="w=&quot;2012&quot; and q=&quot;dawletbay&quot;">
+                    <then>
+                        <output expression="&quot;Login ham parolin'iz duris.&quot;&amp;Tochar(13)&amp;&quot;Tizimge xosh keldiniz&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Parol yaki loginde qate bar&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;Qayta urinip ko'rewdi qaleysiz be?&quot;" newline="True"/>
+                <input variable="a"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
